@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle, #2a1c12, #120a05);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Georgia", serif;
+}
+
+/* WRAPPER */
+.letter-wrapper {
+  padding: 20px;
+}
+
+/* PAPER */
+.letter-paper {
+  background: #f6e3c5;
+  width: min(92vw, 420px);
+  min-height: 520px;
+  padding: 28px;
+  border-radius: 6px;
+  box-shadow:
+    0 25px 40px rgba(0,0,0,0.6),
+    inset 0 0 20px rgba(0,0,0,0.1);
+  background-image:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,0.04) 1px,
+      transparent 1px
+    );
+  background-size: 100% 28px;
+}
+
+/* TEXT */
+#typedText {
+  font-size: 17px;
+  line-height: 1.8;
+  color: #3b2a1a;
+  white-space: pre-wrap;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+  #typedText {
+    font-size: 16px;
+  }
+}
